@@ -8,5 +8,21 @@
      3. Polymorphism 
      4. Inheritance
 
+### Strings
+
+
+### Exceptation Handling 
+
+
+### Multithreading 
+
+
+### Generic 
+
+### Collections
+
+
+
+
 
 
