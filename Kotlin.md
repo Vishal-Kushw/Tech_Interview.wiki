@@ -17,16 +17,19 @@
 
 
 ## Kotlin Functions
--  What is Extension functions.
--  What is inline function.
--  What are scope functions.
--  What is infix function.
+- **What is Extension functions.**
+- **What is inline function.**
+- **What are scope functions.**
+- **What is infix function.**
 
    Practical 
-- Create inline funtion and use that
-- Create any String extension funtion and use that
-- Create Lambda function to validate string length is 10
-- Create Lambda function to sum the list of Integer
+- **Create inline funtion and use that**
+- **Create any String extension funtion and use that**
+- **Create Lambda function to validate string length is 10**
+- **Create Lambda function to sum the list of Integer**
+- **Write a string Extension function with a return Vovel are present or not.**
+- **Write a sample high order function.**
+- **Write a Basic Example Of High order function.**
 
 
 ## Kotlin Language feature
