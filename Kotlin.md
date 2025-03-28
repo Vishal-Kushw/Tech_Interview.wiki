@@ -77,6 +77,17 @@
    for example     greaterThan(5)   == returns list {7,9}
 
 
+Que : Given user data class with id, name and salary, how to get all user names from list of user
+Ans : 
+data class User(val id: Int, val name: String, val salary: Int)
+val u1 = User(1, "AAA", 1000)
+val u2 = User(2, "BBB", 2000)
+val u3 = User(3, "CCC", 3000)
+val u4 = User(4, "DDD", 4000)
+val userList = listOf<User>(u1, u2, u3, u4)
+val allUserNames = userList.map { user -> user.name }
+println(allUserNames)
+
 
 ## Kotlin Collection
 - **Collections API in Kotlin**
