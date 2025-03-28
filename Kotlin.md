@@ -5,6 +5,9 @@
 
 - **What is the difference between Var and Val**
 
+
+
+
 - **What is the difference between Var and Val**
 
 - **What is const what is the different B/w val and const.**
@@ -14,6 +17,12 @@
 - **Different types of classes**
 - **Different type of Functions,**
 - **Variables, Access Modifiers**
+- **What is an Init block in Kotlin**
+- **var, val, any, nothing, unit, type alis, inline value class **
+- **run let with also apply lazy lateinit**
+- **What is destruction in kotlin android**
+- **What is an Init block in Kotlin**
+
 
 
 ## Kotlin Functions
@@ -21,6 +30,7 @@
 - **What is inline function.**
 - **What are scope functions.**
 - **What is infix function.**
+- **What is High order function in kotlin**
 
    Practical 
 - **Create inline funtion and use that**
@@ -34,23 +44,42 @@
 
 ## Kotlin Language feature
 - **What is lateinit and lazy keyword.**
+- **What is the Elvis operator in Kotlin**
 - **Whats is nullable in kotlin.**
+- **What are the Kotlin-scoped functions**
 - **Explain Safe call, Elvis and Not Null Assertion operator in the context of Kotlin.**
 - **Explain the concept of null safety in Kotlin.**
 - **What is dataclass in kotlin.**
 - **How to declare Static variable in kotlin.**
 - **What are compainion objects.**
 - **What is sceald class in kotlin.**
+- **Write a singleton class in kotlin.**
+- **Write a singleton property and method in normal class in kotlin.**
+- ** What is data class**
+- **What is the singleton class in Kotlin, and how do we create it**
+
+
 
  Practical
 
 - **Create Sealed class and use that**
 - **Create data class and show the use of copy funtion**
+- **Given user data class with id, name and salary, how to get all user names from list of user.**
+- **Show the use of kotlin let, run, with, also and apply function by example.**
 - **Show the use of kotlin also and apply function by example**
 - **Write a singleton property and method in normal class in kotlin**
 - **How to choose between apply and with**
+- **Show the use of kotlin let, run, with, also and apply function by example**
+- **Write extension function to get all greater number from integer list which are the greater then pass argumet**
+   
+   list = {1, 5, 7,9,2,3}
+   
+   for example     greaterThan(5)   == returns list {7,9}
 
 
 
+## Kotlin Collection
+- **Collections API in Kotlin**
 
 
+***
