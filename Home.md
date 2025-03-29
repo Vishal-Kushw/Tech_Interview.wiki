@@ -1,10 +1,10 @@
-**Welcome to the Android Interview Preprations WiKi!**
+**Welcome to the Android Interview Preparations Wiki!**
 
-The Interview Prepration start form
+The Interview Preparation start form
 * [Java ](https://github.com/Vishal-Kushw/Tech_Interview/wiki/Java)
 * [Kotlin ](https://github.com/Vishal-Kushw/Tech_Interview/wiki/Kotlin) 
 * Coroutines
-* Android
+* [Android ](https://github.com/Vishal-Kushw/Tech_Interview/wiki/Android)
 * Dependency Injection 
 * S.O.L.I.D
 * Logical Patterns
