@@ -2,8 +2,14 @@
 
 ### _Var and Val_
 
-- **How to declare Variables in kotlin**
 - **What is the difference between Var and Val**
+   
+    \-In Kotlin We can declare variable through Var and Val keyword
+      -**Var** 
+      -**Val** 
+    ```kotlin
+    Var name = 
+  ```
 - **What is const what is the different B/w val and const.**
 
 ### _OOPS in Kotlin_
@@ -90,5 +96,9 @@ Ans :
 ### _Kotlin Collection_
 - **Collections API in Kotlin**
 
+
+***
+
+***
 
 ***
