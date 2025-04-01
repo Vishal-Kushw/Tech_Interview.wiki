@@ -95,10 +95,3 @@ Ans :
 
 ### _Kotlin Collection_
 - **Collections API in Kotlin**
-
-
-***
-
-***
-
-***
