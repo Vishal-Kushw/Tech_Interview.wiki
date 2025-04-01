@@ -1,15 +1,15 @@
 ## Kotlin Basic
 
-### Var and Val
+### _Var and Val_
+
 - **How to declare Variables in kotlin**
-- **What is the difference between Var and Val**
 - **What is the difference between Var and Val**
 - **What is const what is the different B/w val and const.**
 
-## OOPS in Kotlin
+### _OOPS in Kotlin_
 
 - **Different types of classes**
-- **Different type of Functions,**
+- **Different type of Functions**
 - **Variables, Access Modifiers**
 - **What is an Init block in Kotlin**
 - **Any, Nothing, Unit,Type-Alis, Inline value class**
@@ -17,16 +17,19 @@
 - **What is destruction in kotlin android**
 - **What is an Init block in Kotlin**
 
+   **====> OOPS Practical<====**
 
 
-## Kotlin Functions
+### _Kotlin Functions_
+
 - **What is Extension functions.**
 - **What is inline function.**
 - **What are scope functions.**
 - **What is infix function.**
 - **What is High order function in kotlin**
 
-   Practical 
+====> Function Practical<====
+
 - **Create inline funtion and use that**
 - **Create any String extension funtion and use that**
 - **Create Lambda function to validate string length is 10**
@@ -36,7 +39,7 @@
 - **Write a Basic Example Of High order function.**
 
 
-## Kotlin Language feature
+### _Kotlin Language feature_
 - **What is lateinit and lazy keyword.**
 - **What is the Elvis operator in Kotlin**
 - **Whats is nullable in kotlin.**
@@ -84,7 +87,7 @@ Ans :
 `println(allUserNames)`
 
 
-## Kotlin Collection
+### _Kotlin Collection_
 - **Collections API in Kotlin**
 
 
