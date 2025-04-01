@@ -18,7 +18,7 @@
 - **Different type of Functions,**
 - **Variables, Access Modifiers**
 - **What is an Init block in Kotlin**
-- **var, val, any, nothing, unit, type alis, inline value class **
+- **Any, Nothing, Unit,Type-Alis, Inline value class**
 - **run let with also apply lazy lateinit**
 - **What is destruction in kotlin android**
 - **What is an Init block in Kotlin**
@@ -55,7 +55,6 @@
 - **What is sceald class in kotlin.**
 - **Write a singleton class in kotlin.**
 - **Write a singleton property and method in normal class in kotlin.**
-- ** What is data class**
 - **What is the singleton class in Kotlin, and how do we create it**
 
 
