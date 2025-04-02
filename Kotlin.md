@@ -1,15 +1,18 @@
+
 ## Kotlin Basic
 
 ### _Var and Val_
 
-- **What is the difference between Var and Val**
+<details>
+<summary><strong>What is the difference between Var and Val.</strong></summary>  
    
-    \-In Kotlin We can declare variable through Var and Val keyword
+    In Kotlin We can declare variable through Var and Val keyword
+
       -**Var** 
       -**Val** 
-    ```kotlin
-    Var name = 
-  ```
+ 
+</details>
+
 - **What is const what is the different B/w val and const.**
 
 ### _OOPS in Kotlin_
@@ -22,6 +25,34 @@
 - **run let with also apply lazy lateinit**
 - **What is destruction in kotlin android**
 - **What is an Init block in Kotlin**
+
+<details>
+<summary><strong>What are the differences among flatMap(), map() and flatten() in Kotlin? Explain with code example.</strong></summary>  
+
+sdsd
+- `flatMap()` merges two collections into a single one 
+- `map()` results in a list of lists
+- `flatten()` produces the same result as `flatMap()`. So `flatMap()` is a combination of the two functions: `map()` and then `flatten()`
+
+The following code example with commented output illustrates their use cases:
+
+```kotlin
+class Data(val items : List<String>)
+
+val dataObjects = listOf(
+    Data(listOf("a", "b", "c")), 
+    Data(listOf("1", "2", "3"))
+)
+
+val items: List<String> = dataObjects.flatMap { it.items } //[a, b, c, 1, 2, 3]
+val items2: List<List<String>> = dataObjects.map { it.items } //[[a, b, c], [1, 2, 3]] 
+
+val nestedCollections: List<Int> = listOf(listOf(1,2,3), listOf(5,4,3)).flatten() //[1, 2, 3, 5, 4, 3]
+```
+
+</details>
+
+
 
    _**====> OOPS Practical <====**_
 
