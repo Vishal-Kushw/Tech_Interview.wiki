@@ -13,7 +13,11 @@ In Kotlin We can declare variable through Var and Val keyword
  
 </details>
 
-- **What is const what is the different B/w val and const.**
+<details>
+<summary><strong>What is const what is the different B/w val and const.</summary></strong>
+
+</details>
+
 
 ### _OOPS in Kotlin_
 
@@ -26,31 +30,6 @@ In Kotlin We can declare variable through Var and Val keyword
 - **What is destruction in kotlin android**
 - **What is an Init block in Kotlin**
 
-<details>
-<summary><strong>What are the differences among flatMap(), map() and flatten() in Kotlin? Explain with code example.</strong></summary>  
-
-sdsd
-- `flatMap()` merges two collections into a single one 
-- `map()` results in a list of lists
-- `flatten()` produces the same result as `flatMap()`. So `flatMap()` is a combination of the two functions: `map()` and then `flatten()`
-
-The following code example with commented output illustrates their use cases:
-
-```kotlin
-class Data(val items : List<String>)
-
-val dataObjects = listOf(
-    Data(listOf("a", "b", "c")), 
-    Data(listOf("1", "2", "3"))
-)
-
-val items: List<String> = dataObjects.flatMap { it.items } //[a, b, c, 1, 2, 3]
-val items2: List<List<String>> = dataObjects.map { it.items } //[[a, b, c], [1, 2, 3]] 
-
-val nestedCollections: List<Int> = listOf(listOf(1,2,3), listOf(5,4,3)).flatten() //[1, 2, 3, 5, 4, 3]
-```
-
-</details>
 
 
 
@@ -125,4 +104,35 @@ Ans :
 
 
 ### _Kotlin Collection_
-- **Collections API in Kotlin**
+
+
+
+<details>
+<summary><strong>Collections API in Kotlin</summary></strong>
+
+</details>
+
+<details>
+<summary><strong>What are the differences among flatMap(), map() and flatten() in Kotlin? Explain with code example.</strong></summary>  
+
+- `flatMap()` merges two collections into a single one 
+- `map()` results in a list of lists
+- `flatten()` produces the same result as `flatMap()`. So `flatMap()` is a combination of the two functions: `map()` and then `flatten()`
+
+The following code example with commented output illustrates their use cases:
+
+```kotlin
+class Data(val items : List<String>)
+
+val dataObjects = listOf(
+    Data(listOf("a", "b", "c")), 
+    Data(listOf("1", "2", "3"))
+)
+
+val items: List<String> = dataObjects.flatMap { it.items } //[a, b, c, 1, 2, 3]
+val items2: List<List<String>> = dataObjects.map { it.items } //[[a, b, c], [1, 2, 3]] 
+
+val nestedCollections: List<Int> = listOf(listOf(1,2,3), listOf(5,4,3)).flatten() //[1, 2, 3, 5, 4, 3]
+```
+
+</details>
