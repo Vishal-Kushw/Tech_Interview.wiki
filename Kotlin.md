@@ -6,10 +6,10 @@
 <details>
 <summary><strong>What is the difference between Var and Val.</strong></summary>  
    
-    In Kotlin We can declare variable through Var and Val keyword
+In Kotlin We can declare variable through Var and Val keyword
 
-      -**Var** 
-      -**Val** 
+-**Var** 
+-**Val** 
  
 </details>
 
