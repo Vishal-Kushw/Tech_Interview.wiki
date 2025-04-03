@@ -5,11 +5,20 @@
 
 <details>
 <summary><strong>What is the difference between Var and Val.</strong></summary>  
-   
-In Kotlin We can declare variable through Var and Val keyword
+We can delcared variable in kotlin through Var and Val the key diffence b/w them is
 
--**Var** 
--**Val** 
+ - **Var** - is Multable in nature means after delcaration we can change variable value
+```kotlin
+val name: String = "Vishal"
+val age = 30  // Type inference (Int)
+```
+
+ - **Val** - is InMultable in nature means after delcaration we cannot change variable value
+```kotlin
+var score: Int = 100
+score = 120  // Allowed
+```
+
  
 </details>
 
@@ -17,6 +26,71 @@ In Kotlin We can declare variable through Var and Val keyword
 <summary><strong>What is const what is the different B/w val and const.</summary></strong>
 
 </details>
+
+
+<details>
+<summary><strong>Different types of classes</summary></strong>
+
+Different type of classes in kotlin are 
+1. Normal/Regulare class
+2. DataClass
+3. [Singleton/Object Class](#singletonobject-class)
+4. Abstract class
+5. Interface 
+6. Sealed Class
+7. Enum Class
+8. Companion Class
+
+</details>
+
+
+<details><summary>
+<a id="singletonobject-class"></a>
+<strong>Singleton/Object Class
+</strong></summary>
+
+
+```kotlin
+object Database {
+    fun connect() {
+        println("Connected to the database")
+    }
+}
+```
+</details> 
+
+	
+<details>
+<summary><strong>Different type of Functions</summary></strong>
+
+1. Normal regular function
+2. Single Expression function
+3. Inline function
+4. High-order function
+5. Lamda function
+6. extension function
+7. Default parameter 
+8. Named argument 
+  
+</details>
+  
+<details>
+<summary><strong>What are Access Modifiers</summary></strong>
+
+- Public 
+- Protected
+- Private
+- Internal 
+
+| Modifier   | Scope                     | Access in Subclass | Access Outside Class | Access Outside Module |
+|-----------|--------------------------|--------------------|----------------------|----------------------|
+| **public**   | Everywhere               | ✅ Yes             | ✅ Yes               | ✅ Yes               |
+| **private**  | Within class/file        | ❌ No              | ❌ No                | ❌ No                |
+| **protected** | Within class & subclass | ✅ Yes             | ❌ No                | ❌ No                |
+| **internal**  | Within the same module  | ✅ Yes             | ✅ Yes               | ❌ No                |
+
+</details>
+
 
 
 ### _OOPS in Kotlin_
