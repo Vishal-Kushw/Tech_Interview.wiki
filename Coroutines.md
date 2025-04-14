@@ -1,21 +1,21 @@
 ## Basic Understanding 
 
-### Basic of Thread and Threads in Android 
+### Basics of Thread and Threads in Android 
 
-**- What is thread and Multithreadig?**
-
-**- What is threads and multithreading in android?**
+**- What is thread and multithreading?**
+    
+**- What are threads and multithreading in Android?**
 
 **- How to **
 
 
 ### Introduction to Coroutines 
 
-**- What is Coroutines?**
+**- What are Coroutines?**
 
-**- How coroutine is diffrent from the thread?**
+**- How is coroutine different from the thread?**
 
-**- Why Coroutines are called light weight threads show with some code examples?**
+**- Why are Coroutines called lightweight threads? Could you show me some code examples?**
 
 
 
